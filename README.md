@@ -2,7 +2,7 @@
 
 ### 1\. Target Encoding 特征工程
 
-在本次比赛中，**Target Encoding** 被证明是一个有效的特征工程方法。
+在本次比赛中，使用**Target Encoding** 是一个有效的特征工程方法。
 
 -   对每一个类别特征的取值：
     
